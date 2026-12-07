@@ -3,6 +3,10 @@
 import base64
 import os
 
+import truststore
+
+truststore.inject_into_ssl()
+
 import requests
 from dotenv import load_dotenv
 
